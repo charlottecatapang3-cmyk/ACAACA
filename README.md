@@ -68,3 +68,4 @@ All records are invented.
 2. Install dependencies if needed: `pip install -r requirements.txt`.
 3. Choose **Runtime > Run all**, and upload `data/cleaned_dataset.csv` when asked.
 4. Images are saved in `results/`.
+bryll
