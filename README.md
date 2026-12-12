@@ -1,8 +1,8 @@
 # Epstein Persons of Interest: Predicting "In Black Book"
 
 ## 1. Group Information
-- **Group Name:** Bejer & Catapang
-- **Members:** [Your first name] Bejer, [Partner's first name] Catapang
+- **Group Name:** B & C Historix
+- **Members:** Bejer, Catapang
 - **Topic:** Epstein Files, Persons of Interest List
 - **Video Link:** [PASTE VIDEO LINK HERE]
 
